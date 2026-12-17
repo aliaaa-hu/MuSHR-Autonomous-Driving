@@ -3,6 +3,8 @@
 
 How does a small robotic car find its position, choose a route and steer through a turn? This project connected LiDAR localization, path planning and steering control on the MuSHR platform using Python, NumPy and ROS.
 
+[Watch the full vehicle demo (5 min 43 s, muted MP4)](https://raw.githubusercontent.com/aliaaa-hu/MuSHR-Autonomous-Driving/main/demos/full-run.mp4) · [View file on GitHub](demos/full-run.mp4)
+
 ## Three controllers on the car
 
 | PID | Pure Pursuit | Model predictive control |
