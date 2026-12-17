@@ -1,6 +1,5 @@
 # MuSHR Autonomous Vehicle | Navigation & Control
 
-**University of Washington · EE 545 · Fall 2026**
 
 How does a small robotic car find its position, choose a route and steer through a turn? This project connected LiDAR localization, path planning and steering control on the MuSHR platform using Python, NumPy and ROS.
 
